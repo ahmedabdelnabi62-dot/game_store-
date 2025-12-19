@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - GameStore</title>
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif;}
+body {background:#040014; color:#fff;}
+
+/* Navbar */
+.navbar {width:100%; padding:20px 40px; display:flex; justify-content:space-between; align-items:center; position:fixed; top:0; z-index:200; background:rgba(0,0,0,0.25); backdrop-filter:blur(10px);}
+.logo {font-size:32px; font-weight:bold; color:#ff4757;}
+.nav-links {display:flex; list-style:none; gap:35px;}
+.nav-links a {text-decoration:none; color:#fff; font-size:18px; transition:0.3s;}
+.nav-links a:hover {color:#ff4757;}
+.nav-icons {display:flex; gap:20px; font-size:26px;}
+.nav-icons i:hover {color:#ff4757; transform:scale(1.15);}
+
+/* Hero-style background image */
+.hero-bg {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    overflow: hidden;
+    z-index: -1;
+}
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.hero-bg::after {
+    content: "";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(0,0,0,0.6); /* الفلتر الغامق */
+}
+
+/* Content on top of background */
+.about-header {
+    position: absolute;
+    top:50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 200;
+}
+.about-header h1 {
+    font-size: 60px;
+    color: #fff;
+    text-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+.about-header p {
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* About content */
+.about-content {
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 18px;
+}
+.about-content h2 {color:#ff4757; font-size:36px; margin-bottom:20px;}
+.about-content p {margin-bottom:20px;}
+
+/* Footer */
+footer{background:#0e0a2b;padding:40px;margin-top:40px;}
+.footer-container{display:flex;justify-content:space-between;margin-bottom:20px;}
+.footer-left h3{color:#ff4757;font-size:28px;}
+.footer-right a{color:#fff;text-decoration:none;margin-left:20px;transition:0.3s;}
+.footer-right a:hover{color:#ff4757;}
+.copy{text-align:center;margin-top:10px;opacity:0.6;}
+</style>
+</head>
+<body>
+
+<header>
+<nav class="navbar">
+<div class="logo">GameStore</div>
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="games.html">Games</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-icons">
+<i class='bx bx-bell'></i>
+<i class='bx bx-log-in' onclick="window.location.href='login.html'"></i>
+<i class='bx bx-user-plus' onclick="window.location.href='signup.html'"></i>
+</div>
+</nav>
+</header>
+
+<!-- Hero image with dark overlay -->
+<section class="hero-bg">
+    <img src="image\home3.jpg" alt="About Background">
+    <div class="about-header">
+        <h1>About GameStore</h1>
+        <p>Discover our journey and mission to bring premium gaming experiences.</p>
+    </div>
+</section>
+
+<!-- About content -->
+<div class="about-content">
+<h2>Welcome to GameStore!</h2>
+<p>At GameStore, we bring you the latest and greatest in gaming entertainment. From trending titles to classic adventures, we cater to every gamer’s needs.</p>
+<p>Our mission is to create a modern, user-friendly platform where gamers can explore, discover, and purchase top-quality games effortlessly.</p>
+<p>Whether you're a casual player or a hardcore enthusiast, GameStore is your ultimate destination for premium gaming experiences.</p>
+</div>
+
+<footer>
+<div class="footer-container">
+<div class="footer-left">
+<h3>GameStore</h3>
+<p>Your gateway to premium gaming.</p>
+</div>
+<div class="footer-right">
+<a href="#">Privacy Policy</a>
+<a href="#">Terms</a>
+<a href="#">Support</a>
+</div>
+</div>
+<p class="copy">&copy; 2025 GameStore. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

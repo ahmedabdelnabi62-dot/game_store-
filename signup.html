@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            height: 100vh;
+        }
+
+        /* الصورة اللي في خلفية السين */
+        .bg-container img {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.35);
+            z-index: -1;
+        }
+
+        /* بوكس التسجيل */
+        .signup-box {
+            width: 380px;
+            padding: 35px;
+            background: rgba(255, 255, 255, 0.13);
+            backdrop-filter: blur(12px);
+            border-radius: 15px;
+
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        .signup-box h2 {
+            text-align: center;
+            color: white;
+            margin-bottom: 25px;
+        }
+
+        .input-field {
+            margin-bottom: 18px;
+        }
+
+        .input-field input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+        }
+
+        .btn {
+            display: inline-block;        
+            width: 100%;                  
+            padding: 12px;
+            background: #3742fa;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;           
+            text-decoration: none;        
+            margin-top: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #2636e0;
+            transform: scale(1.05);
+        }
+
+        .small {
+            color: #fff;
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        .small a {
+            color: #00aaff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- الصورة:-) -->
+    <div class="bg-container">
+        <img src="image\img2.jpg" alt="Background">
+    </div>
+
+    <!-- بوكس السين -->
+    <div class="signup-box">
+        <h2>Create Account</h2>
+
+        <div class="input-field">
+            <input type="text" placeholder="Full Name">
+        </div>
+
+        <div class="input-field">
+            <input type="email" placeholder="Email">
+        </div>
+
+        <div class="input-field">
+            <input type="password" placeholder="Password">
+        </div>
+
+        <a href="home.html" class="btn">Sign Up</a>
+
+        <p class="small">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </div>
+
+</body>
+</html>

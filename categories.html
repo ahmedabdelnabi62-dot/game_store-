@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Categories - GameStore</title>
+<link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+body{background:#040014;color:#fff;}
+.navbar{width:100%;padding:20px 40px;display:flex;justify-content:space-between;align-items:center;position:fixed;top:0;z-index:200;background:rgba(0,0,0,0.25);backdrop-filter:blur(10px);}
+.logo{font-size:32px;font-weight:bold;color:#ff4757;}
+.nav-links{display:flex;list-style:none;gap:35px;}
+.nav-links a{text-decoration:none;color:#fff;font-size:18px;transition:0.3s;}
+.nav-links a:hover{color:#ff4757;}
+.nav-icons{display:flex;gap:20px;font-size:26px;}
+.nav-icons i:hover{color:#ff4757;transform:scale(1.15);}
+.page-title{padding:140px 40px 40px;font-size:50px;text-align:center;}
+ .bg-container img {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.4);
+            z-index: -1;
+        }
+
+/* Projects Section */
+.projects {
+    padding: 60px 40px;
+    background-color: #040014;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+}
+
+.projects .title {
+    font-size: 45px;
+    color: #ff4757;
+    margin-bottom: 40px;
+}
+
+/* Grid for project cards */
+.projects .content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+/* Individual project card */
+.project-card {
+    background: #0e0a2b;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 0 25px rgba(0,0,0,0.35);
+}
+
+/* Image inside project card */
+.project-card .project-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.12);
+}
+
+/* Info below the image */
+.project-card .project-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.project-card .project-category {
+    font-size: 14px;
+    color: #ff4757;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project-card .project-title span {
+    font-size: 18px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.project-card .more-details {
+    text-decoration: none;
+    color: #3742fa;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.project-card .more-details:hover {
+    color: #2c33d6;
+    text-decoration: underline;
+}
+
+footer{background:#0e0a2b;padding:40px;margin-top:40px;}
+.footer-container{display:flex;justify-content:space-between;margin-bottom:20px;}
+.footer-left h3{color:#ff4757;font-size:28px;}
+.footer-right a{color:#fff;text-decoration:none;margin-left:20px;transition:0.3s;}
+.footer-right a:hover{color:#ff4757;}
+.copy{text-align:center;margin-top:10px;opacity:0.6;}
+</style>
+</head>
+<body>
+<header>
+<nav class="navbar">
+<div class="logo">GameStore</div>
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="games.html">Games</a></li>
+<li><a href="categories.html">Categories</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+<div class="nav-icons">
+<i class='bx bx-bell'></i>
+<i class='bx bx-log-in' onclick="window.location.href='login.html'"></i>
+<i class='bx bx-user-plus' onclick="window.location.href='signup.html'"></i>
+</div>
+</nav>
+</header>
+<div class="bg-container">
+        <img src="image\home.png" alt="Background">
+    </div>
+
+<section>
+    
+<div class="bg-container">
+        <img src="image\BO4.JPEG" alt="Background">
+    </div>
+
+    <h1 class="page-title">OUR GAMES</h1>
+</section>
+<section class="projects" id="projects" >
+    <div class="content">
+
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image\cod2.jpeg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Modern warfare 2 (2022)</span>
+                <a href="https://www.callofduty.com/modernwarfare2"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/Vanguard.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Vanguard (2021) </span>
+                <a href="https://www.callofduty.com/vanguard"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/BO-Cold-War.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>Black ops<br>Cold War (2020)</span>
+                <a href="https://www.callofduty.com/blackopscoldwar"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div><div class="project-card">
+            <div class="project-image">
+                <img src="image/WARZONE.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>WARZONE (2019)</span>
+                <a href="https://www.callofduty.com/warzone"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div><div class="project-card">
+            <div class="project-image">
+                <img src="image/MW1.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Modern warfare (2019)</span>
+                <a href="https://www.callofduty.com/modernwarfare"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div><div class="project-card">
+            <div class="project-image">
+                <img src="image/BO4.JPEG">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>BLACK OPS 4 (2018)</span>
+                <a href="https://www.callofduty.com/blackops4"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+<!------------------------------------------------------------------------>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/WW2.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br> World War 2 (2017)</span>
+                <a href="https://www.callofduty.com/wwii"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div><div class="project-card">
+            <div class="project-image">
+                <img src="image/MW Remastered.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>MW Remastered (2016)</span>
+                <a href="https://store.steampowered.com/app/393080/Call_of_Duty_Modern_Warfare_Remastered/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image\Store_BO6PDP_Hero.webp">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Black ops 3 (2015)</span>
+                <a href="https://www.callofduty.com/blackops3"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/Advanced Warfare.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Advanced Warfare (2014)</span>
+                <a href="https://www.callofduty.com/advancedwarfare"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/Ghosts.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Ghosts (2013)</span>
+                <a href="https://www.callofduty.com/ghosts"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/BLACK OPS 2.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>Black ops II (2012)</span>
+                <a href="https://www.callofduty.com/blackops2"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+</div>
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="image/MW3.jpeg">
+                </div>
+                <div class="project-info">
+                <p class="project-category">Shooter</p>
+                <strong class="project-title">
+                    <span>call of duty<br>Modern Warfare 3 (2011)</span>
+                    <a href="https://www.callofduty.com/mw3"class="more-details">More<br>details</a>
+                 </strong>
+                </div>
+            </div>
+
+<!-- mw3 -->
+        
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/BLACK OPS 1.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>black ops I (2010)</span>
+                <a href="https://www.callofduty.com/blackops"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/call of duty 4.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty 4 <br>reflex (2009)</span>
+                <a href="https://store.steampowered.com/app/7940/Call_of_Duty_4_Modern_Warfare/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/old modern warfare 2.webp">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>old mw 2(2009)</span>
+                <a href="https://store.steampowered.com/app/10180/Call_of_Duty_Modern_Warfare_2_2009/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/world at war.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty<br>World At War (2008)</span>
+                <a href="https://store.steampowered.com/app/10090/Call_of_Duty_World_at_War/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/Call_of_Duty_3.jpg">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty 3 (2006)</span>
+                <a href="https://gamefabrique.com/games/call-of-duty-3/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div><div class="project-card">
+            <div class="project-image">
+                <img src="image/call-of-duty-2.webp">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty 2 (2005)</span>
+                <a href="https://gamefabrique.com/games/call-of-duty-2/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        
+        <div class="project-card">
+            <div class="project-image">
+                <img src="image/call-of-duty-1.webp">
+            </div>
+            <div class="project-info">
+            <p class="project-category">Shooter</p>
+            <strong class="project-title">
+                <span>call of duty 1 (2003)</span>
+                <a href="https://oceanofgamesu.com/call-of-duty-1-download/"class="more-details">More<br>details</a>
+             </strong>
+            </div>
+        </div>
+        
+        
+    </div>
+    
+
+</section>
+
+<footer>
+<div class="footer-container">
+<div class="footer-left">
+<h3>GameStore</h3>
+<p>Your gateway to premium gaming.</p>
+</div>
+<div class="footer-right">
+<a href="#">Privacy Policy</a>
+<a href="#">Terms</a>
+<a href="#">Support</a>
+</div>
+</div>
+<p class="copy">&copy; 2025 GameStore. All rights reserved.</p>
+</footer>
+</body>
+</html>

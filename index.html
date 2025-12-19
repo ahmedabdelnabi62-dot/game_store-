@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Store - Home</title>
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #040014;
+            color: #fff;
+        }
+
+        /* اول الناف بار */
+        .navbar {
+            width: 100%;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: fixed;
+            top: 0;
+            z-index: 200;
+            background: rgba(0, 0, 0, 0.25); 
+            backdrop-filter: blur(10px);
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff4757;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover { color: #ff4757; }
+
+        .nav-icons {
+            display: flex;
+            gap: 20px;
+            font-size: 26px;
+        }
+
+        .nav-icons i:hover {
+            color: #ff4757;
+            transform: scale(1.15);
+        }
+
+        /* اول البانر */
+        .hero {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .hero-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: brightness(0.35);
+        }
+
+        .hero-content {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 80px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255,255,255,0.3);
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            background-color: #ff4757;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 10px;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #ff2e3c;
+            transform: scale(1.05);
+        }
+
+        .btn-secondary {
+            background-color: #3742fa;
+        }
+
+        .btn-secondary:hover {
+            background-color: #2c33d6;
+        }
+
+        /* الترند */
+        .featured {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .featured h2 {
+            font-size: 45px;
+            margin-bottom: 40px;
+        }
+
+        .game-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 35px;
+        }
+
+        /* كروت الالعاب */
+        .game-card {
+            background: #0e0a2b;
+            padding: 20px;
+            border-radius: 18px;
+            transition: 0.35s;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .game-card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+        }
+
+        /* الصور */
+        .game-img-box {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            border-radius: 15px;
+        }
+
+        .game-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .game-card:hover img {
+            transform: scale(1.12);
+        }
+
+        .game-card h3 {
+            margin-top: 15px;
+            font-size: 20px;
+        }
+
+        .price {
+            margin: 10px 0;
+            font-size: 18px;
+            color: #ff4757;
+            font-weight: bold;
+        }
+
+        .buy-btn {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 25px;
+            background: linear-gradient(90deg, #ff4757, #ff6b81);
+            border-radius: 8px;
+            text-decoration: none;
+            color: #fff;
+            font-size: 17px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(255, 71, 87, 0.3);
+        }
+
+        .buy-btn:hover {
+            background: linear-gradient(90deg, #ff2e3c, #ff4757);
+            transform: scale(1.08);
+            box-shadow: 0 0 15px rgba(255, 71, 87, 0.5);
+        }
+
+        /* بوتون الصفحة اللي بعدها*/
+        .next-btn {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 14px 40px;
+            background: #3742fa;
+            border-radius: 12px;
+            text-decoration: none;
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .next-btn:hover {
+            background: #2636e0;
+            transform: scale(1.08);
+        }
+
+        /* الفوتر */
+        footer {
+            background: #0e0a2b;
+            padding: 40px;
+            margin-top: 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 20px;
+        }
+
+        .footer-left h3 {
+            color: #ff4757;
+            font-size: 28px;
+        }
+
+        .footer-right a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 20px;
+            transition: 0.3s;
+        }
+
+        .footer-right a:hover {
+            color: #ff4757;
+        }
+
+        .copy {
+            text-align: center;
+            margin-top: 10px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ناف بار -->
+<header>
+    <nav class="navbar">
+        <div class="logo">GameStore</div>
+
+        <ul class="nav-links">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="games.html">Games</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>  
+
+        <div class="nav-icons">
+            <i class='bx bx-bell'></i>
+            <i class='bx bx-log-in' onclick="window.location.href='login.html'"></i>
+            <i class='bx bx-user-plus' onclick="window.location.href='signup.html'"></i>
+        </div>
+
+    </nav>
+</header>
+
+<!-- الهيرو اول صفحة -->
+<section class="hero">
+    <img src="image/img4.jpg" alt="Hero Banner" class="hero-img" />
+    <div class="hero-content">
+        <h1>Unleash The Gamer Inside You</h1>
+        <p>Explore a massive world of top-tier games and trending adventures.</p>
+        <a href="games.html" class="btn">Browse Games</a>
+        <a href="categories.html" class="btn btn-secondary">Explore Categories</a>
+    </div>
+</section>
+
+<!-- بداية البوكس بتاع الالعاب -->
+<section class="featured">
+    
+    
+    <h2>🔥 Trending Games</h2>
+
+    <div class="game-grid">
+
+        <div class="game-card shine">
+            <div class="game-img-box">
+                <img src="image/new8.jpg" alt="Game 1" />
+            </div>
+            <h3>Marvel's Contest Of Champions</h3>
+            <p class="price">$39.99</p>
+            <a href="https://playcontestofchampions.com/" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="game-card shine">
+            <div class="game-img-box">
+                <img src="image/trending4.jpg" alt="Game 2" />
+            </div>
+            <h3>Ghost Of Tsushima</h3>
+            <p class="price">$49.99</p>
+            <a href="https://www.amazon.com/-/ar/dp/B098G9M9ZN/ref=sr_1_1?adgrpid=1331511138419649&dib=eyJ2IjoiMSJ9.K8OZklRz4yBT_pIQTFa85jZ2wXbX0bzn69bfdtgh9N7smM4rLD4No3c7mUc_xJxpI2BwVxhrNT8Hmk1nuMSmUJeto0vy0_20kIhNQpu9uajb7PuO_KEGW-c89M-w9AHtZF-zZ7kLVXDYX8x57dO1yJM1BrQy8czZEhs-cOwgCPdHdtqek1zKCWvrtxh4pYySpwRp-7vgMzL5DZ6cV-Z3s3K_6Wfn9WHUYJy6pyLPFmc.ynDozqJy8oiptOtPb0OZzsOtn4lcN7EKhVHjiRKqEjg&dib_tag=se&hvadid=83219730143745&hvbmt=be&hvdev=c&hvlocint=139679&hvlocphy=223748&hvnetw=o&hvqmt=e&hvtargid=kwd-83220651379432%3Aloc-187&hydadcr=26587_11688742&keywords=ghost%2Bof%2Btsushima&mcid=06df8fdb44fd3bd998231e43d9a0990c&msclkid=7fe45a90aed610e3e68e33aa5ede9001&qid=1765470241&sr=8-1&th=1" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="game-card shine">
+            <div class="game-img-box">
+                <img src="image/trending5.png" alt="Game 3" />
+            </div>
+            <h3>GTA V</h3>
+            <p class="price">$29.99</p>
+            <a href="https://www.rockstargames.com/gta-v/" class="buy-btn">Buy Now</a>
+        </div>
+
+        <div class="game-card shine">
+            <div class="game-img-box">
+                <img src="image/new6.png" alt="Game 4" />
+            </div>
+            <h3>PUBG</h3>
+            <p class="price">$59.99</p>
+            <a href="https://pubg.com/en/main" class="buy-btn">Buy Now</a>
+        </div>
+
+    </div>
+
+    <a href="games.html" class="next-btn">Next Page →</a>
+
+</section>
+
+<!-- الفوتر -->
+<footer>
+    <div class="footer-container">
+        <div class="footer-left">
+            <h3>GameStore</h3>
+            <p>Your gateway to premium gaming.</p>
+        </div>
+
+        <div class="footer-right">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms</a>
+            <a href="#">Support</a>
+        </div>
+    </div>
+
+    <p class="copy">&copy; 2025 GameStore. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
